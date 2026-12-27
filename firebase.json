@@ -1,0 +1,36 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "propmap-real-estate",
+          "appId": "1:116749629742:android:24529c049ce149b25da2bf",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "propmap-real-estate",
+          "configurations": {
+            "android": "1:116749629742:android:24529c049ce149b25da2bf",
+            "ios": "1:116749629742:ios:d24664af208eb4335da2bf",
+            "web": "1:116749629742:web:94aa26e48e2189505da2bf"
+          }
+        }
+      }
+    }
+  },
+  "firestore": {
+    "rules": "firestore.rules",
+    "indexes": "firestore.indexes.json"
+  },
+  "auth": {
+    "providers": {
+      "emailPassword": true,
+      "googleSignIn": {
+        "oAuthBrandDisplayName": "PropMap",
+        "supportEmail": "graphics121234@gmail.com"
+      }
+    }
+  }
+}

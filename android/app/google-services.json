@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "116749629742",
+    "project_id": "propmap-real-estate",
+    "storage_bucket": "propmap-real-estate.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:116749629742:android:24529c049ce149b25da2bf",
+        "android_client_info": {
+          "package_name": "com.propmap.propmap"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "116749629742-r9gta059ucg2h6pu8mn1n9gq4ei5b742.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.propmap.propmap",
+            "certificate_hash": "ed066f752ebc2cd5880ba22d75d5265d640ab4c5"
+          }
+        },
+        {
+          "client_id": "116749629742-tdrk5enud0a5d5ogfg4jdgkdu2u37gec.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAp0JbiNqqSgXHBWQwqPcs8azui-r83vOY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "116749629742-tdrk5enud0a5d5ogfg4jdgkdu2u37gec.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "116749629742-5a5r0j3f1amjqq27jiggtrg1n8lisn02.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.propmap.propmap"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
